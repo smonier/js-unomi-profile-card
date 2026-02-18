@@ -1,0 +1,13 @@
+{
+  "name": "profilnt:profileCard",
+  "dynamic": false,
+  "fields": [
+    {
+      "name": "unomiProperties",
+      "selectorType": "UnomiPropertySelector",
+      "selectorOptionsMap": {
+        "multiple": "true"
+      }
+    }
+  ]
+}

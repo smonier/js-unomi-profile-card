@@ -1,0 +1,28 @@
+{
+  "expandAll": "Développer tout",
+  "collapseAll": "Réduire tout",
+  "unknownName": "Nom inconnu",
+  "defaultCard": "Données principales",
+  "unknownCard": "Carte inconnue",
+  "yes": "Oui",
+  "no": "Non",
+  "emailNotAvailable": "E-mail non disponible",
+  "loading": "Chargement du profil...",
+  "profileError": "Impossible de charger les données du profil.",
+  "profileUnavailable": "Les données du profil ne sont pas disponibles.",
+  "editModeHint": "L'aperçu du profil n'est pas disponible en mode édition.",
+  "emptySelection": "Aucune propriété sélectionnée.",
+  "placeholderName": "Nom du profil",
+  "placeholderEmail": "email@domaine",
+  "placeholderCard": "Carte",
+  "placeholderField": "Champ",
+  "placeholderValue": "Valeur",
+  "placeholderAction": "Actions",
+  "selector": {
+    "loading": "Chargement des propriétés Unomi...",
+    "error": "Impossible de charger les propriétés",
+    "label": "Propriétés Unomi",
+    "placeholder": "Sélectionner des propriétés",
+    "empty": "Aucune propriété disponible"
+  }
+}

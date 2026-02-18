@@ -1,0 +1,28 @@
+{
+  "expandAll": "Expand all",
+  "collapseAll": "Collapse all",
+  "unknownName": "Unknown Name",
+  "defaultCard": "Main Data",
+  "unknownCard": "Unknown Card",
+  "yes": "Yes",
+  "no": "No",
+  "emailNotAvailable": "Email not available",
+  "loading": "Loading profile...",
+  "profileError": "Unable to load profile data.",
+  "profileUnavailable": "Profile data is not available.",
+  "editModeHint": "Profile preview is unavailable in edit mode.",
+  "emptySelection": "No properties selected.",
+  "placeholderName": "Profile name",
+  "placeholderEmail": "email@domain",
+  "placeholderCard": "Card",
+  "placeholderField": "Field",
+  "placeholderValue": "Value",
+  "placeholderAction": "Actions",
+  "selector": {
+    "loading": "Loading Unomi properties...",
+    "error": "Unable to load properties",
+    "label": "Unomi properties",
+    "placeholder": "Select properties",
+    "empty": "No properties available"
+  }
+}

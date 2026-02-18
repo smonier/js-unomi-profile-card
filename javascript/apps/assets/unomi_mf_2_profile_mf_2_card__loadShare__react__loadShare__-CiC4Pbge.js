@@ -1,0 +1,2 @@
+import{g as r}from"./_commonjsHelpers-CqkleIqs.js";import{u as e}from"./unomi_mf_2_profile_mf_2_card__mf_v__runtimeInit__mf_v__-Ckdx3Bju.js";const{initPromise:o}=e,t=o.then(_=>_.loadShare("react",{customShareInfo:{shareConfig:{singleton:!0,strictVersion:!1,requiredVersion:"^18.3.1"}}})),a=await t.then(_=>_());var i=a;const m=r(i);export{m as R,i as u};
+//# sourceMappingURL=unomi_mf_2_profile_mf_2_card__loadShare__react__loadShare__-CiC4Pbge.js.map

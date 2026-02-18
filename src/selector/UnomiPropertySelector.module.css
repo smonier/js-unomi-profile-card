@@ -1,0 +1,42 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.message {
+  color: #4a4a4a;
+  font-size: 0.9rem;
+}
+
+.error {
+  color: #b42318;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+}
+
+.checkbox {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border: 1px solid #cbd5f5;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.checkbox input {
+  width: 14px;
+  height: 14px;
+}
+
+.optionLabel {
+  font-size: 0.85rem;
+  color: #1e1e1e;
+}
